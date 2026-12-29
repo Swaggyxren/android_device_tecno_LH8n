@@ -79,3 +79,6 @@
 
 # PQ data
 /data/pq(/.*)? u:object_r:vendor_pq_data_file:s0
+
+# Mali r49p1 compat shims
+/(vendor|system/vendor)/lib(64)?/lib(cxx|cuti1s|gpu_au0)\.so u:object_r:same_process_hal_file:s0
