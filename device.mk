@@ -134,7 +134,7 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # DTB
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/prebuilt/dtb.img:$(TARGET_OUT)/dtb.img
+    device/tecno/LH8n-kernel/prebuilt/dtb.img:$(TARGET_OUT)/dtb.img
 
 # DT2W
 PRODUCT_COPY_FILES += \
